@@ -1,41 +1,47 @@
 # ===== 자스(JAS) .gitignore =====
-# 목적: 비밀정보·서버 전용 파일·찌꺼기를 깃허브에 올리지 않기
-# 규칙: 여기 적힌 건 git이 "없는 셈" 치고 추적 안 함 → 서버에만 남음
+# 주의: git은 "줄 맨 앞 #"만 주석으로 본다.
+# 파일이름 옆에 설명을 붙이면 막기에 실패하므로, 설명은 항상 윗줄에만 적는다.
 
-# ── 🔑 비밀정보 (절대 올리면 안 됨!) ──
-config.php          # DB 비밀번호·API 키 전부 들어있음
+# ── 비밀정보 (절대 올리면 안 됨!) ──
+# config.php: DB 비밀번호·API 키 전부 들어있음
+config.php
+secrets.php
 *.env
 .env
-secrets.php
 
-# ── 🖥 서버 전용 파일 (서버에만 있고 로컬엔 없음) ──
+# ── 서버 전용 파일 ──
 db.php
 profile.php
 
-# ── 📦 업로드/생성물 (용량 크고 깃에 불필요) ──
+# ── 업로드/생성물 ──
 uploads/
 cache/
 tmp/
 *.log
 
-# ── 🔤 폰트 (용량 큼, 서버에 이미 있음) ──
+# ── 폰트 (용량 큼, 서버에 이미 있음) ──
 fonts/
 
-# ── 🧪 진단·테스트 찌꺼기 (지울 예정인 것들) ──
+# ── 진단·테스트 찌꺼기 ──
 gdcheck.php
 vidcheck.php
 navertest.php
 whentest.php
 threads_debug.php
 db_view.php
+fb_test.php
+meta_test.php
+trend_test.php
+trend_debug.php
 
-# ── 💾 백업 파일 ──
+# ── 백업·임시 파일 ──
 *.tar.gz
 *.zip
 *.bak
+*.save
 app_backup_*
 
-# ── 🗑 OS·에디터 찌꺼기 ──
+# ── OS·에디터 찌꺼기 ──
 .DS_Store
 Thumbs.db
 desktop.ini
