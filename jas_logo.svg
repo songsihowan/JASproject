@@ -1,0 +1,48 @@
+<svg width="680" height="615" viewBox="0 0 680 615" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>자스(JAS) 로봇 올빼미 마스코트 로고</title>
+<desc>자동 SNS 서비스 자스의 마스코트 — 파란 로봇 올빼미가 안테나에 하트를 달고, 가슴에 좋아요 하트를 품고 있는 친근한 로고</desc>
+
+<rect x="298" y="440" width="30" height="24" rx="9" fill="#f5a623"/>
+<rect x="352" y="440" width="30" height="24" rx="9" fill="#f5a623"/>
+
+<path d="M210 295 C180 300, 172 335, 196 360 C205 350, 210 330, 216 318 Z" fill="#154aa8"/>
+<path d="M470 290 C505 275, 520 245, 500 225 C490 245, 478 268, 466 282 Z" fill="#154aa8"/>
+
+<line x1="308" y1="172" x2="288" y2="112" stroke="#154aa8" stroke-width="9" stroke-linecap="round"/>
+<circle cx="286" cy="106" r="13" fill="#f5a623"/>
+<circle cx="286" cy="106" r="5" fill="#fff"/>
+<line x1="372" y1="172" x2="392" y2="112" stroke="#154aa8" stroke-width="9" stroke-linecap="round"/>
+<path d="M393 110 C387 104, 382 101, 382 96 C382 92, 386 90, 389 91 C391 92, 392 94, 393 95 C394 94, 395 92, 397 91 C400 90, 404 92, 404 96 C404 101, 399 104, 393 110 Z" fill="#ff5a7a"/>
+
+<rect x="205" y="155" width="270" height="300" rx="88" fill="#1f5fd0"/>
+<rect x="232" y="185" width="216" height="180" rx="82" fill="#eef4fc"/>
+
+<circle cx="252" cy="210" r="4" fill="#b9cdee"/>
+<circle cx="428" cy="210" r="4" fill="#b9cdee"/>
+<circle cx="252" cy="342" r="4" fill="#b9cdee"/>
+<circle cx="428" cy="342" r="4" fill="#b9cdee"/>
+
+<circle cx="300" cy="262" r="38" fill="#0a2a6b"/>
+<circle cx="300" cy="262" r="31" fill="#ffffff"/>
+<circle cx="300" cy="262" r="18" fill="#2f74e0"/>
+<circle cx="300" cy="262" r="10" fill="#0a2a6b"/>
+<circle cx="294" cy="255" r="5" fill="#ffffff"/>
+
+<circle cx="380" cy="262" r="38" fill="#0a2a6b"/>
+<circle cx="380" cy="262" r="31" fill="#ffffff"/>
+<circle cx="380" cy="262" r="18" fill="#2f74e0"/>
+<circle cx="380" cy="262" r="10" fill="#0a2a6b"/>
+<circle cx="374" cy="255" r="5" fill="#ffffff"/>
+
+<polygon points="322,298 358,298 340,326" fill="#f5a623"/>
+<polygon points="330,313 350,313 340,326" fill="#e08e10"/>
+
+<rect x="305" y="378" width="70" height="52" rx="12" fill="#0a2a6b"/>
+<path d="M340 416 C326 405, 316 398, 316 388 C316 380, 324 376, 330 378 C335 379, 338 383, 340 386 C342 383, 345 379, 350 378 C356 376, 364 380, 364 388 C364 398, 354 405, 340 416 Z" fill="#ff5a7a"/>
+
+<polygon points="460,142 462,148 468,150 462,152 460,158 458,152 452,150 458,148" fill="#f5a623"/>
+<polygon points="232,138 234,144 240,146 234,148 232,154 230,148 224,146 230,144" fill="#f5a623"/>
+
+<text x="340" y="548" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', sans-serif" font-size="62" font-weight="700" fill="#1f5fd0">자스<tspan font-size="30" dx="12" font-weight="600" fill="#6b7d9c">JAS</tspan></text>
+<text x="340" y="586" text-anchor="middle" font-family="Pretendard, 'Apple SD Gothic Neo', sans-serif" font-size="18" font-weight="400" fill="#8a9ab5">자동으로 올려주는 SNS 도우미</text>
+</svg>
